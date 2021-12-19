@@ -1,7 +1,7 @@
 # Bienvenue sur le wiki de Union Gouv
 
 ![Capture d'écran du site](docs/images/uniongouv-wiki-1.png "Capture d'écran du site")
-![Caprutre d'crn site union gouv](https://raw.githubusercontent.com/RaitoBezarius/unionGov/develop/docs/images/uniongouv-wiki-1-850x378.png)
+![Capture d'écran site union gouv](https://raw.githubusercontent.com/RaitoBezarius/unionGov/develop/docs/images/uniongouv-wiki-1-850x378.png)
 
 Ce wiki décrit l'utilisation du site web permettant de créer son équipe gouvernementale.
 
@@ -17,4 +17,7 @@ Qui redirige ensuite vers l'hébergement : https://uniongov.lahfa.xyz
 
 Accès à la page d'administration Django : https://uniongov.lahfa.xyz/admin
 
+## Page d'administration
+
+![Capture d'écran site union gouv page admin](https://raw.githubusercontent.com/RaitoBezarius/unionGov/develop/docs/images/uniongouv-wiki-2.png)
 
