@@ -1,5 +1,7 @@
 # Bienvenue sur le wiki de Union Gouv
 
+![Capture d'écran du site](docs/images/uniongouv-wiki-1.png "Capture d'écran du site")
+
 Ce wiki décrit l'utilisation du site web permettant de créer son équipe gouvernementale.
 
 Voir plus de détail sur la page du projet : [Union Gouv](https://github.com/primairepopulaire/unionGov)
