@@ -11,7 +11,7 @@ Ce projet est indépendant de la primaire populaire.
 
 ## Accès aux sites
 
-Le site web est accessible via cette adresse : https://gouv.plusbellelapolitique.fr
+Le site web est accessible via cette adresse : https://gouv.charlotte-marchandise.fr
 
 Qui redirige ensuite vers l'hébergement : https://uniongov.lahfa.xyz
 
