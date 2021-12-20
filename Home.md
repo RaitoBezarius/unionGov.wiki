@@ -30,10 +30,10 @@ AUTHENTICATION AND AUTHORIZATION
 
 GOV
 
-| Nom                   | Description                 |   |
-| --------------------- | --------------------------- | --- |
-| **Candidates**        | Liste des personnalités | **Add** pour ajouter **Change** pour éditer  |
-| **Config refs**       |         |    |
-| **Configs**           |         |    |
+| Nom                   | Description                                                          |     |
+| --------------------- | -------------------------------------------------------------------- | --- |
+| **Candidates**        | Liste des personnalités                                              | **Add** pour ajouter **Change** pour éditer  |
+| **Config refs**       | Référence d'un gouvernement                                          |     |
+| **Configs**           | Table des choix des références                                       |     |
 | **Positions**         | Liste des choix (ministères, proutidente, première miniprout)        |  **Add** pour ajouter **Change** pour éditer  |
-| **Users**             | Pas utilisé         |    |
+| **Users**             | Pas utilisé                                                          |     |
