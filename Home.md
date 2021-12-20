@@ -23,10 +23,10 @@ Accès à la page d'administration Django : https://uniongov.lahfa.xyz/admin
 
 AUTHENTICATION AND AUTHORIZATION
 
-| Nom               | Description           |   |
-| ----------------- | --------------------- | --- |
-| **Groups**        | Groupe d'utilisateurs |  |
-| **Users**         | Utilisateurs          | **Add** pour ajouter **Change** pour éditer   |
+| Nom               | Description                             |     |
+| ----------------- | --------------------------------------- | --- |
+| **Groups**        | Groupe d'utilisateurs                   |     |
+| **Users**         | Gestion des accès utilisateurs          | **Add** pour ajouter **Change** pour éditer   |
 
 GOV
 
@@ -35,5 +35,5 @@ GOV
 | **Candidates**        | Liste des personnalités | **Add** pour ajouter **Change** pour éditer  |
 | **Config refs**       |         |    |
 | **Configs**           |         |    |
-| **Positions**         | Liste des choix (ministères, présidente, première ministre)        |  **Add** pour ajouter **Change** pour éditer  |
+| **Positions**         | Liste des choix (ministères, proutidente, première miniprout)        |  **Add** pour ajouter **Change** pour éditer  |
 | **Users**             | Pas utilisé         |    |
