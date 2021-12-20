@@ -21,4 +21,19 @@ Accès à la page d'administration Django : https://uniongov.lahfa.xyz/admin
 
 ![Capture d'écran site union gouv page admin](https://raw.githubusercontent.com/RaitoBezarius/unionGov/develop/docs/images/uniongouv-wiki-2.png)
 
-* 
+AUTHENTICATION AND AUTHORIZATION
+
+| Nom               | Description           |   |
+| ----------------- | --------------------- | --- |
+| **Groups**        | Groupe d'utilisateurs |  |
+| **Users**         | Utilisateurs          | **Add** pour ajouter **Change** pour éditer   |
+
+GOV
+
+| Nom                   | Description                 |   |
+| --------------------- | --------------------------- | --- |
+| **Candidates**        | Liste des personnalités | **Add** pour ajouter **Change** pour éditer  |
+| **Config refs**       |         |    |
+| **Configs**           |         |    |
+| **Positions**         | Liste des choix (ministères, présidente, première ministre)        |  **Add** pour ajouter **Change** pour éditer  |
+| **Users**             | Pas utilisé         |    |
